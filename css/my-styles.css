@@ -9,6 +9,27 @@ main { margin-top: 16px; }
 article { margin-bottom: 20px; }
 article:nth-child(3n + 1) { clear: left; }
 article img { width: 100%; height: 260px; object-fit: contain; object-position: top; }
+#art-button {
+  background: #62508f;
+  color: #fff;
+  border: 2px solid #62508f;
+  border-radius: 999px;
+  padding: 10px 22px;
+  margin: 4px 0 18px;
+  font: 600 0.95rem Poppins, Arial, sans-serif;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+#art-button:hover {
+  background: #493970;
+  border-color: #493970;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(73, 57, 112, 0.25);
+}
+#art-button:focus-visible {
+  outline: 3px solid #20233a;
+  outline-offset: 3px;
+}
 .about { background: #b9a7e8; }
 .profile-image { display: block; max-width: 200px; width: 100%; margin: 0 auto; }
 @media (max-width: 600px) {
