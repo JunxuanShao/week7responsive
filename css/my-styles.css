@@ -48,3 +48,5 @@ article img { width: 100%; height: 260px; object-fit: contain; object-position: 
 #image-viewer::backdrop { background: rgba(0, 0, 0, 0.8); }
 #viewer-image { display: block; max-width: 88vw; max-height: 80vh; width: auto; height: auto; margin: 10px auto 0; }
 #close-viewer { display: block; margin-left: auto; border: 0; background: transparent; color: #20233a; font-size: 32px; line-height: 1; cursor: pointer; }
+
+article p { font-size: 0.8rem; }
