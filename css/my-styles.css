@@ -43,3 +43,8 @@ article img { width: 100%; height: 260px; object-fit: contain; object-position: 
 .contact-form input, .contact-form textarea { display: block; width: 100%; padding: 10px; border: 1px solid #62508f; border-radius: 5px; background: #fff; color: #20233a; font: inherit; }
 .contact-form button { margin-top: 16px; padding: 10px 22px; background: #62508f; color: #fff; border: 0; border-radius: 24px; font: inherit; cursor: pointer; }
 .contact-form button:hover, .contact-form button:focus { background: #493970; }
+
+#image-viewer { max-width: 95vw; max-height: 95vh; padding: 16px; border: 0; border-radius: 8px; }
+#image-viewer::backdrop { background: rgba(0, 0, 0, 0.8); }
+#viewer-image { display: block; max-width: 88vw; max-height: 80vh; width: auto; height: auto; margin: 10px auto 0; }
+#close-viewer { display: block; margin-left: auto; border: 0; background: transparent; color: #20233a; font-size: 32px; line-height: 1; cursor: pointer; }
