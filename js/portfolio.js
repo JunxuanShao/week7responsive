@@ -1,11 +1,21 @@
-const button = document.getElementById("art-button");
-const preview = document.getElementById("art-preview");
+const viewer = document.getElementById("image-viewer");
 
-button.addEventListener("click", function () {
-  preview.hidden = !preview.hidden;
-  if (preview.hidden) {
-    button.textContent = "Show larger image";
-  } else {
-    button.textContent = "Hide larger image";
-  }
-});
+if (viewer) {
+  const largeImage = document.getElementById("viewer-image");
+  const closeViewer = document.getElementById("close-viewer");
+  const artworks = document.querySelectorAll("article a");
+
+  artworks.forEach(function (artwork) {
+    artwork.addEventListener("click", function (event) {
+      if (typeof viewer.showModal !== "function") return;
+      event.preventDefault();
+      largeImage.src = artwork.href;
+      largeImage.alt = artwork.querySelector("img").alt;
+      viewer.showModal();
+    });
+  });
+
+  closeViewer.addEventListener("click", function () {
+    viewer.close();
+  });
+}
